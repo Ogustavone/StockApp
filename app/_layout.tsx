@@ -1,24 +1,54 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import { Stack } from 'expo-router';
+import { MaterialIcons } from '@expo/vector-icons';
+import { Tabs } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import 'react-native-reanimated';
-
-import { useColorScheme } from '@/hooks/use-color-scheme';
-
-export const unstable_settings = {
-  anchor: '(tabs)',
-};
+import { COLORS } from '../constants/appConstants';
+import { ProductProvider } from '../context/ProductContext';
 
 export default function RootLayout() {
-  const colorScheme = useColorScheme();
+  const backgroundColor = COLORS.SECONDARY;
+  const textColor = COLORS.TEXT;
 
   return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-        <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
-      </Stack>
-      <StatusBar style="auto" />
-    </ThemeProvider>
+    <ProductProvider>
+      <Tabs
+        screenOptions={{
+          headerStyle: {
+            backgroundColor: backgroundColor,
+            borderBottomWidth: 0,
+            shadowOpacity: 0,
+            elevation: 0,
+          },
+          headerTintColor: textColor,
+          tabBarStyle: {
+            backgroundColor: backgroundColor,
+            borderColor: COLORS.BORDER_DARK,
+            elevation: 0,
+            shadowOpacity: 0,
+          },
+          tabBarActiveTintColor: textColor,
+          tabBarInactiveTintColor: '#888',
+        }}
+      >
+        <Tabs.Screen
+          name="index"
+          options={{
+            title: 'Catálogo',
+            tabBarIcon: ({ color, size }) => (
+              <MaterialIcons name="manage-search" size={size} color={color} />
+            ),
+          }}
+        />
+        <Tabs.Screen
+          name="insights"
+          options={{
+            title: 'Insights',
+            tabBarIcon: ({ color, size }) => (
+              <MaterialIcons name="space-dashboard" size={size} color={color} />
+            ),
+          }}
+        />
+      </Tabs>
+      <StatusBar style="light" />
+    </ProductProvider>
   );
 }
