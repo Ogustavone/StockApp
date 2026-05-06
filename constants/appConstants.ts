@@ -1,0 +1,44 @@
+export const COLORS = {
+  PRIMARY: '#1c1c29',
+  SECONDARY: '#282834',
+  TERTIARY: '#3B3A49',
+  TEXT: '#ffffff',
+  TEXT_MUTED: '#88888b',
+  ERROR: '#ff4444',
+  SUCCESS: '#4CAF50',
+  ORANGE: '#FF9800',
+  BORDER: '#24242b',
+  BORDER_DARK: '#24242b',
+  FAB_BG: '#f0f0f0',
+  USER_BUBBLE: '#2563eb',
+  LLM_BUBBLE: '#252525',
+  BACKGROUND_CARD: '#1c1c1e',
+  BACKGROUND_MODAL: '#141415',
+  BACKGROUND_DARK: '#18181b',
+};
+
+export const UI = {
+  TOAST_DURATION: 3000,
+  FAB_SIZE: 60,
+  FAB_ICON_SIZE: 32,
+  BORDER_RADIUS: 12,
+  CARD_HEIGHT: 200,
+  IMAGE_HEIGHT: 120,
+  MODAL_CORNER_RADIUS: 24,
+};
+
+export const IMAGE_CONFIG = {
+  ASPECT: [3, 2] as const,
+  QUALITY: 0.7,
+  BARCODE_TYPES: ['ean13', 'ean8', 'qr', 'code128'] as const,
+};
+
+export const SUGGESTED_PRICE_MULTIPLIER = 1.6;
+
+export const RESPONSIVE_GRID = {
+  MOBILE_COLUMNS: 2,
+  TABLET_COLUMNS: 3,
+  DESKTOP_COLUMNS: 4,
+  TABLET_BREAKPOINT: 600,
+  DESKTOP_BREAKPOINT: 900,
+};
