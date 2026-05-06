@@ -42,7 +42,6 @@ const TypingIndicator = () => {
     );
 };
 
-// 1. Adicione este hook antes do componente AssistantFab:
 const useKeyboardHeight = () => {
     const [keyboardHeight, setKeyboardHeight] = useState(0);
 
