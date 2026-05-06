@@ -1,50 +1,34 @@
-# Welcome to your Expo app 👋
+# StockApp - Gestão de Estoque com IA e Scanner
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este projeto é um sistema de gerenciamento de estoque desenvolvido em **React Native (Expo)** focado em revendedores de eletrônicos. O app automatiza o cadastro via código de barras e utiliza inteligência artificial para auxiliar na precificação e análise de lucro.
 
-## Get started
+## 🚀 Principais Funcionalidades
 
-1. Install dependencies
+*   **Scanner de Código de Barras**: Cadastro rápido de produtos utilizando a câmera do dispositivo para leitura de EAN-13.
+*   **Assistente IA**: Consultor integrado via OpenRouter para sugestões de anúncios e análise de mercado.
+*   **Gestão Financeira**: Cálculo automático de ROI (Retorno sobre Investimento) e controle de lucro por venda.
+*   **Histórico de Vendas**: Registro detalhado de movimentações para acompanhamento de performance.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Tecnologias Utilizadas
 
-2. Start the app
+*   **Framework**: React Native com Expo (File-based Routing).
+*   **Estado Global**: React Context API para gerenciamento de inventário e vendas.
+*   **IA**: Integração com modelos LLM via API do OpenRouter.
+*   **Hardware**: Expo Camera para leitura de códigos de barras.
 
-   ```bash
-   npx expo start
-   ```
+## 📦 Como Rodar o Projeto
 
-In the output, you'll find options to open the app in a
+1.  **Dependências**:
+    ```bash
+    npm install
+    ```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1.  **Execução**:
+    ```bash
+    npx expo start
+    ```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Notas de Desenvolvimento
+*   Para testes, recomenda-se o uso do **Expo Go** em um dispositivo físico para validar o scanner de câmera.
